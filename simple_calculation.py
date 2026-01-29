@@ -11,7 +11,7 @@ def add_numbers(a, b):
 
 # This part is executing when the script is run directly
 if __name__ == "__main__":
-    num1 = 5
+    num1 = 8
     num2 = 3
 
     # This is calling the function and storing the result
